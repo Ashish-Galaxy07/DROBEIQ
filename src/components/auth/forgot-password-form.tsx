@@ -33,7 +33,7 @@ export function ForgotPasswordForm({
           Forgot your password?
         </h1>
         <p className="text-sm text-muted-foreground">
-          Enter the email associated with your CLOSETIQ account and we&apos;ll
+          Enter the email associated with your DROBEIQ account and we&apos;ll
           send a secure link to reset your password.
         </p>
       </div>

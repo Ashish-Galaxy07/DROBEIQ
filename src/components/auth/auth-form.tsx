@@ -42,7 +42,7 @@ export function AuthForm({
         <h1 className="font-serif text-3xl font-medium tracking-tight text-foreground">
           {mode === "login"
             ? "Sign in to your wardrobe"
-            : "Create your CLOSETIQ account"}
+            : "Create your DROBEIQ account"}
         </h1>
         <p className="text-sm text-muted-foreground">
           {mode === "login"
@@ -169,7 +169,7 @@ export function AuthForm({
       <div className="mt-6 border-t border-border pt-5 text-center text-sm text-muted-foreground">
         {mode === "login" ? (
           <>
-            New to CLOSETIQ?{" "}
+            New to DROBEIQ?{" "}
             <Link
               href="/signup"
               className="font-medium text-foreground underline underline-offset-4 hover:text-taupe"

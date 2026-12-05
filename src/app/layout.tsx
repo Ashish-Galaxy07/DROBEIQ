@@ -26,12 +26,34 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
+  applicationName: "DROBEIQ",
   title: {
-    default: "CLOSETIQ — Digital Wardrobe & Outfit Planner",
-    template: "%s · CLOSETIQ",
+    default: "DROBEIQ — Digital Wardrobe & Outfit Planner",
+    template: "%s · DROBEIQ",
   },
   description:
-    "Your wardrobe. Your style. Smarter choices. Digitize your wardrobe, compose curated outfits, get explainable recommendations, and plan your week.",
+    "Your wardrobe. Your style. Smarter choices. Digitize your wardrobe, compose curated outfits, get explainable recommendations, and plan your week with DROBEIQ.",
+  keywords: [
+    "DROBEIQ",
+    "digital wardrobe",
+    "outfit planner",
+    "capsule wardrobe",
+    "AI stylist",
+    "personal styling",
+  ],
+  openGraph: {
+    title: "DROBEIQ — Digital Wardrobe & Outfit Planner",
+    description:
+      "Your wardrobe. Your style. Smarter choices. Digitize your wardrobe, compose curated outfits, get explainable recommendations, and plan your week.",
+    siteName: "DROBEIQ",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "DROBEIQ — Digital Wardrobe & Outfit Planner",
+    description:
+      "Your wardrobe. Your style. Smarter choices. Digitize your wardrobe, compose curated outfits, and plan your week.",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

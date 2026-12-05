@@ -183,7 +183,7 @@ export function RecommendationsClient({
             Complete your core wardrobe to unlock Smart Picks
           </h2>
           <p className="mx-auto mt-2 max-w-lg text-sm leading-relaxed text-muted-foreground">
-            {result.message} CLOSETIQ only recommends real garments you already
+            {result.message} DROBEIQ only recommends real garments you already
             own—never placeholder items.
           </p>
           <div className="mt-5 flex flex-wrap items-center justify-center gap-2">

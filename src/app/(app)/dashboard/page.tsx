@@ -194,7 +194,7 @@ async function DashboardContent() {
               Start building your digital wardrobe
             </h2>
             <p className="mt-2 max-w-lg text-sm leading-relaxed text-muted-foreground">
-              Your CLOSETIQ dashboard updates automatically from your real
+              Your DROBEIQ dashboard updates automatically from your real
               items. Add a few tops, bottoms, and footwear pieces to unlock
               Outfit Studio, Smart Picks, and your weekly calendar.
             </p>

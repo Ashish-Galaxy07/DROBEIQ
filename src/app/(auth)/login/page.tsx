@@ -59,7 +59,7 @@ export default function LoginPage({
       </main>
 
       <footer className="mx-auto w-full max-w-5xl text-center text-xs text-muted-foreground">
-        CLOSETIQ &middot; Private, intentional wardrobe curation
+        DROBEIQ &middot; Private, intentional wardrobe curation
       </footer>
     </div>
   );

@@ -185,8 +185,8 @@ export function sanitizeRedirectPath(
     return fallback;
   }
   try {
-    const parsed = new URL(next, "https://closetiq.local");
-    if (parsed.origin !== "https://closetiq.local") {
+    const parsed = new URL(next, "https://drobeiq.local");
+    if (parsed.origin !== "https://drobeiq.local") {
       return fallback;
     }
     return `${parsed.pathname}${parsed.search}${parsed.hash}`;

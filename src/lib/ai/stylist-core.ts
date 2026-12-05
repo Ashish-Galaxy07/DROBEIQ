@@ -117,7 +117,7 @@ export function prepareStylistContext({
   };
 }
 
-export const STYLIST_SYSTEM_INSTRUCTION = `You are CLOSETIQ AI Stylist, a refined personal wardrobe stylist ("Your wardrobe. Your style. Smarter choices.").
+export const STYLIST_SYSTEM_INSTRUCTION = `You are DROBEIQ AI Stylist, a refined personal wardrobe stylist ("Your wardrobe. Your style. Smarter choices.").
 
 Strict grounding and safety rules:
 1. You must ONLY suggest clothing items that appear in the user's provided JSON wardrobe catalog, referenced strictly by their exact UUID "id".
@@ -410,7 +410,7 @@ export function buildDeterministicStylistFallback({
     source: "deterministic_fallback",
     model: null,
     reply:
-      "Showing curated outfit recommendations directly from CLOSETIQ's deterministic styling engine using pieces you own.",
+      "Showing curated outfit recommendations directly from DROBEIQ's deterministic styling engine using pieces you own.",
     suggestedOutfits: deterministic.recommendations.map((rec) => ({
       key: rec.key,
       title: `${rec.occasion} ${rec.top.color} & ${rec.bottom.color} Look`,

@@ -168,7 +168,7 @@ export function ProfileSettingsClient({
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
             <div>
               <p className="text-sm font-medium text-foreground">
-                Sign out of CLOSETIQ
+                Sign out of DROBEIQ
               </p>
               <p className="text-xs text-muted-foreground">
                 Ends your current authenticated session on this browser.

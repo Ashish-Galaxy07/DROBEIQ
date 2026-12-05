@@ -22,7 +22,7 @@ function resolveValidatedImagePath(
 
   if (imageUrl.startsWith("/api/wardrobe/image?")) {
     try {
-      const parsedUrl = new URL(imageUrl, "https://closetiq.local");
+      const parsedUrl = new URL(imageUrl, "https://drobeiq.local");
       const urlPath = parsedUrl.searchParams.get("path");
       if (isOwnedWardrobeImagePath(urlPath, userId)) {
         return urlPath;

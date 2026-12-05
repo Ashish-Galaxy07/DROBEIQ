@@ -41,7 +41,7 @@ export function BrandLogo({
       </span>
       <span className="flex flex-col">
         <span className="font-serif text-xl font-semibold tracking-[0.14em] text-foreground leading-none">
-          CLOSETIQ
+          DROBEIQ
         </span>
         {subtitle && (
           <span className="mt-0.5 text-[10px] uppercase tracking-[0.16em] text-muted-foreground">

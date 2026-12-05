@@ -1,6 +1,7 @@
 {
-  "name": "closetiq",
+  "name": "drobeiq",
   "version": "0.1.0",
+  "description": "DROBEIQ — Minimalist digital wardrobe, outfit curation studio, AI stylist, and weekly outfit planner.",
   "private": true,
   "engines": {
     "node": ">=22.0.0"

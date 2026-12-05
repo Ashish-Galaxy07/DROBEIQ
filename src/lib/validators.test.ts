@@ -111,6 +111,10 @@ test("sanitizes redirect paths and blocks open redirects", () => {
   assert.equal(sanitizeRedirectPath("//evil.com"), "/dashboard");
   assert.equal(sanitizeRedirectPath("/\\evil.com"), "/dashboard");
   assert.equal(sanitizeRedirectPath("https://evil.com/phish"), "/dashboard");
+  assert.equal(
+    sanitizeRedirectPath("https://drobeiq.local/dashboard"),
+    "/dashboard"
+  );
   assert.equal(sanitizeRedirectPath("/ok\r\nLocation: evil"), "/dashboard");
 });
 
@@ -130,13 +134,13 @@ test("enforces wardrobe image path ownership and rejects traversal", () => {
 
 test("rejects spoofed host/origin headers when resolving reset redirect origin", () => {
   const safe = resolveSafeOrigin({
-    configuredSiteUrl: "https://closetiq.vercel.app",
+    configuredSiteUrl: "https://drobeiq.vercel.app",
     requestOrigin: "https://attacker.example",
   });
-  assert.equal(safe, "https://closetiq.vercel.app");
+  assert.equal(safe, "https://drobeiq.vercel.app");
 
   const localAllowed = resolveSafeOrigin({
-    configuredSiteUrl: "https://closetiq.vercel.app",
+    configuredSiteUrl: "https://drobeiq.vercel.app",
     requestOrigin: "http://localhost:3000",
   });
   assert.equal(localAllowed, "http://localhost:3000");

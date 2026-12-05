@@ -52,7 +52,7 @@ export function ResetPasswordForm({
           Set a new password
         </h1>
         <p className="text-sm text-muted-foreground">
-          Choose a strong password of at least 8 characters for your CLOSETIQ
+          Choose a strong password of at least 8 characters for your DROBEIQ
           account.
         </p>
       </div>

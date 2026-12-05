@@ -1,8 +1,8 @@
-# CLOSETIQ
+# DROBEIQ
 
 **Your wardrobe. Your style. Smarter choices.**
 
-CLOSETIQ is a minimalist, editorial digital wardrobe and personal outfit-planning web application built with Next.js App Router, TypeScript, Tailwind CSS, and Supabase. It helps everyday users catalog the clothes they already own, compose curated outfits visually, receive deterministic explainable outfit recommendations, and plan weekly looks ahead of time.
+DROBEIQ is a minimalist, editorial digital wardrobe and personal outfit-planning web application built with Next.js App Router, TypeScript, Tailwind CSS, and Supabase. It helps everyday users catalog the clothes they already own, compose curated outfits visually, receive deterministic explainable outfit recommendations, and plan weekly looks ahead of time.
 
 ---
 

@@ -133,7 +133,7 @@ export default function LandingPage() {
               </h1>
 
               <p className="max-w-xl text-base sm:text-lg leading-relaxed text-muted-foreground">
-                CLOSETIQ transforms the clothes already hanging in your closet
+                DROBEIQ transforms the clothes already hanging in your closet
                 into a quiet, organized studio. Catalog every piece, compose
                 intentional outfits, receive transparent recommendations, and
                 plan your entire week.
@@ -326,7 +326,7 @@ export default function LandingPage() {
               </h2>
               <p className="text-sm sm:text-base leading-relaxed text-muted-foreground">
                 Instead of pushing shopping links or opaque black-box prompts,
-                CLOSETIQ scores combinations deterministically using color
+                DROBEIQ scores combinations deterministically using color
                 theory, garment formality, and seasonal compatibility—strictly
                 across your personal wardrobe inventory.
               </p>
